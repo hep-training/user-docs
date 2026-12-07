@@ -17,12 +17,13 @@ Azza organized the [S3 School](https://s3-school.github.io/s3-2026-lectures/) in
 
 ### How to get credited for training activities?
 
-1. Have an ORCID or register in [ORCID](https://orcid.org/)
-2. Login in HEP Training
-3. Add your ORCID in your profile (Click on your picture on the top-right of the window, select 'My Profile', click on 'Edit profile', add your ORCID and click on 'Update profile')
+1. Sign up on [ORCID](https://orcid.org/) and have an ORCID ID
+2. Login in [HEP Training](https://heptraining.cern.ch)
+3. Add your ORCID ID in your profile (Click on your picture on the top-right of the window, select 'My Profile', click on 'Edit profile', add your ORCID and click on 'Update profile')
 4. Validate your ORCID clicking on the 'Authenticate your ORCID' on the left of your user profile
-5. Login in [APICURON](https://apicuron.org/)
-6. Look at the following contributions that are credited in HEP Training
+5. Login in [APICURON](https://apicuron.org/) using your ORCID
+6. Set your APICURON profile to 'Public' (Go on 'Dashboard' on the top-right corner, select 'Edit Profile' on the left menu, under 'Privacy setting' set to 'Public' and 'Submit')
+7. Look at the following contributions that are credited in HEP Training
 
 #### Contribution: Register a material
 
@@ -65,9 +66,9 @@ HEP Training links with BIP! Scholar to offer trainers a broader view on their r
 
 ### How to display this BIP! Scholar banner in your trainer's profile?
 
-1. Have an ORCID or register in [ORCID](https://orcid.org/)
-2. Login in HEP Training
+1. Have an ORCID ID or register in [ORCID](https://orcid.org/)
+2. Login in [HEP Training](https://heptraining.cern.ch)
 3. Add your ORCID in your profile (Click on your picture on the top-right of the window, select 'My Profile', click on 'Edit profile', add your ORCID and click on 'Update profile')
 4. Login in [BIP](https://bip.imsi.athenarc.gr/site/home) using your ORCID
 5. Go to [BIP! Scholar](https://bip.imsi.athenarc.gr/scholar) and view 'My profile' on the top right of the page. You are now seeing the metrics associated with your research profile.
-6. Back in your [Trainer's profile in HEP Training](https://heptraining.cern.ch/trainers), it should display a BIP! Scholar banner under your name (this may take one day to refresh).
+6. Back to your [Trainer's profile in HEP Training](https://heptraining.cern.ch/trainers), it should display a BIP! Scholar banner under your name (this may take one day to refresh).
